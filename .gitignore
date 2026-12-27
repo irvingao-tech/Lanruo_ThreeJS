@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.check/
+*.log
+video/
+concept/
+Lanruo_ThreeJS_Prompt.md
+shots/walk-*.png
+.env*
+*.local
+
+
